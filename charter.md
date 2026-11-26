@@ -168,3 +168,22 @@ Owner directive (2026-10-21, verbatim): *"You don't need to even monitor, track 
 
 - Wave 1b remains a **pure market-intel marker sweep**: Oct 27 IST read-through, Oct 31 OCC rule text (kill trigger #1), objection-window approach, OPay roadshow signals, Fed Oct 27–28 outcome.
 - Wave 2 synthesis renders the **first tri-focal brief** over the full evidence base (market-intel findings; Wave 1 landscapes included only where they bear on market truth, decisions, or build options on their own merits).
+
+---
+
+## 9. Charter Amendment 005 — risk-free priority × risk-inclined retention × capital-scale fitness (2026-11-26)
+
+Owner directive (2026-11-26, verbatim): *"Yes, priorities risk free strategies but don't ignore risk inclined once too if you discover them"* — issued alongside approval to deploy Cycle 006 with both threads (emerging DeFi strategies × the capital-scale fitness map formalized from the owner's $50 micro-capital stress-test session).
+
+### 9.1 What this changes
+
+1. **Risk-graded strategy output (R-scale, standing):** every strategy card carries a risk grade — **R0** capital-preserved (principal not exposed to market price risk under stated assumptions) · **R1** limited identifiable risk (peg/counterparty/venue; hedgeable or bounded) · **R2** directional beta or liquidity-structure risk · **R3** leverage/fat-tail/structural-collapse exposure · **R4** liquidation-class or total-loss-class exposure. R0 claims must be defended from primary documents, never assumed.
+2. **Priority placement:** R0/R1 cards are placed FIRST in card sections of cycle outputs (implemented as the "Priority placement" block in Cycle 006 Wave 1: D20–D25 precede the risk-inclined block).
+3. **Risk-inclined retention:** R2–R4 discoveries are always recorded and graded — never suppressed; each carries explicit kill criteria and a sizing cap (implemented as the "Risk-inclined placement" block, incl. one R4 do-not-touch flag).
+4. **Capital-scale fitness frame (standing):** every card carries a Minimum Viable Capital (MVC) + its binding constraint; the tier ladder ($50 / $500 / $5k / $50k / $500k+), the verified venue-mechanics layer, and the 4-class edge taxonomy (information/event · yield/carry · arb/basis · regime filter) live in `findings/cycle-006-wave1-r0-fitness.md` Part IIb and are the default analytical layer from Cycle 006 onward.
+
+### 9.2 What this does NOT change
+
+- The standing exclusions (no MEV, no funding-carry, originals-only) and the cycle-002 card idiom are unchanged.
+- The tri-focal lens mandate, marker protocol, and A/B/C evidence grading are unchanged.
+- The $50 stress-test that motivated the frame is a worked example, not a portfolio directive: the program prices edges at all capital scales; the fitness map is descriptive analytics, not an allocation instruction.
