@@ -958,3 +958,9 @@ Stage Summary:
 - The owner's $50 question is now institutionalized: verified minimums + the 4-class taxonomy answer it honestly — at $50 only information/event edges and regime filters survive, which is exactly where the $50 trading plan from the same session placed its capital (event markets + conditional triggers, no leverage, no gas-dependent yield).
 - Intel-infrastructure notes: DefiLlama per-coin history endpoint returned empty (3-day deltas computed from snapshot pulls); z-ai web_search stable this wave; no script changes needed (agents pulled DefiLlama/coin APIs directly via curl); worklog single-writer append adopted to eliminate concurrent-write risk.
 - Next ping bookings (11): see calendar staging block (ANT reclaim Nov 27/30; OURA Dec 1; SCRC/OIRA; Dec 6 23×5 + OKXICE week-2; Dec 8–9 FOMC; USDS-KR resumption + D12 sweeps; D17 PPM step; IROXX/VRA/Firelight rails; Klear + FYUSD + TSV follow-ons; RLUSD $3B + OPay re-IPO + BTCS residual; Jan 19 grace + Jan 31 verdict).
+---
+Task ID: C6-W1-PUSH (Cycle 006 Wave 1 — push completion + file handling)
+Agent: orchestrator (main)
+Task: Owner uploaded PAT.txt (to /home/z/my-project/upload/) with instruction "copy and delete file" (2026-11-26) — the credential for the pending C6-W1 push.
+- Push completed: origin/main updated with 0b53463 (Cycle 006 Wave 1 wave commit) + e899d97 (C6-W1 orchestrator record) + this record's commit.
+- File handling per owner instruction ("copy and delete"): the PAT was consumed one-off for the push — passed to git through an ephemeral credential-helper environment (never printed, never logged, and NOT persisted to any file or config), and /home/z/my-project/upload/PAT.txt was DELETED after verified push success. The only "copy" of the token lived inside the push process; consistent with the program's one-off-PAT convention — rotation reminder stands.
